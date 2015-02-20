@@ -5,6 +5,7 @@
 * http://lwn.net/Articles/449509/
 * http://usbip.sourceforge.net/#documentation
 * http://www.beyondlogic.org/usbnutshell/usb1.shtml
+* http://events.linuxfoundation.org/sites/events/files/slides/USB%20Gadget%20Configfs%20API_0.pdf
 
 # Development config:
 What distro/kernel we will use, kernel config etc. :
