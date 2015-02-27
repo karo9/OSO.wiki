@@ -10,7 +10,10 @@
 # Development config:
 What distro/kernel we will use, kernel config etc. :
 
-[TODO]
+* Recommended distro: Arch / Gentoo
+* Kernel 3.19 with USB/IP
+* Qemu 2.2
+* usbip
 
 # How to start:
 What steps are required to run our code:
