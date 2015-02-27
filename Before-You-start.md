@@ -82,3 +82,7 @@ Check server ip using ifconfig or ip link show
 `usbip attach --remote='server ip' --busid=1-1`
 
 That's all! You've just connected usb device from remote server, check this using dmesg
+
+In my case I've also had to manually load vhci driver
+
+`modprobe vhci_hcd`
