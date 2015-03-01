@@ -86,3 +86,6 @@ That's all! You've just connected usb device from remote server, check this usin
 In my case I've also had to manually load vhci driver
 
 `modprobe vhci_hcd`
+
+Similar tutorial:
+https://www.howtoforge.com/how-to-set-up-a-usb-over-ip-server-and-client-with-ubuntu-10.04
