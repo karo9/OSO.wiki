@@ -21,6 +21,9 @@ What steps are required to run our code:
 ##### Download image
 http://students.mimuw.edu.pl/~kk334669/oso/ArchLinux_2014-64bit.qcow2.tar.xz
 
+User: root
+Password: root
+
 Then create a copy, first will be server, second will be client.
 
 ##### Before starting qemu
