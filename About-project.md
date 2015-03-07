@@ -50,6 +50,8 @@ smartphone as a USB device to his computer just like a physical one. Currently h
 cannot do this. To connect using ADB or Kies we need to use some hacks. We
 would like to eliminate them and just simply allow emulating this connection
 using USB over IP.
+
+http://students.mimuw.edu.pl/~kk334669/oso/usbip_dummyhcd.pdf
 ### Other requirements:
 Our target is to work in open source and with open source. That’s why we would
 like you to develop this project on github or any other opened platform and share
