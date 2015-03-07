@@ -7,6 +7,9 @@
 * http://www.beyondlogic.org/usbnutshell/usb1.shtml
 * http://events.linuxfoundation.org/sites/events/files/slides/USB%20Gadget%20Configfs%20API_0.pdf
 
+#### Some useful presentations:
+http://students.mimuw.edu.pl/~kk334669/oso/training.pdf
+
 # Development config:
 What distro/kernel we will use, kernel config etc. :
 
