@@ -69,3 +69,5 @@ Remember to change busid below:
 `usbip list --remote="server ip"`
 
 `usbip attach --remote="serwer ip" --busid=2-1`
+
+Now You should see new interface on client machine, usb0. Congratulations!
