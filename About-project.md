@@ -22,8 +22,7 @@ computers.
 
 Currently Linux kernel supports device sharing using USBIP. This means that using
 mainline kernel you may connect USB device to one computer and share it with
-another computer using network (https://www.kernel.org/doc/readme/tools-usb-
-usbip-README).
+another computer using network (https://www.kernel.org/doc/readme/tools-usb-usbip-README).
 ### Problem statement
 Current Linux kernel allows you to use a device connected to one computer on
 the other computer system.
