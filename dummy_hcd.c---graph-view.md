@@ -6,3 +6,5 @@ Legend:
 
  START - one can find it in the middle of a picture, start reading from this point
  number - points at a function marked by the same number in a circle (to preserve planarity)
+
+http://students.mimuw.edu.pl/~kk334669/oso/drawing.svg
